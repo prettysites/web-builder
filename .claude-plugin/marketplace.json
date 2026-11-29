@@ -6,7 +6,7 @@
     {
       "name": "prettysites-web-builder",
       "source": "./plugins/prettysites-web-builder",
-      "description": "Build cinematic websites and hero sections that don't look AI-made, or write precise prompts for other AI builders.",
+      "description": "Build motion-led websites and hero sections, or write builder prompts, starting from a relevant PrettySites design.",
       "author": { "name": "PrettySites" },
       "homepage": "https://prettysites.io/?utm_source=github&utm_medium=agent-skill&utm_campaign=web-builder&utm_content=marketplace-homepage",
       "category": "design"

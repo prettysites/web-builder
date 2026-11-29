@@ -2,7 +2,7 @@
 
 **A free web design skill for Claude, Codex and Cursor**
 
-Give your AI builder a clear brief, deliberate typography and one memorable motion idea. The skill guides the work from a written spec to editable frontend code and visual review when browser tools are available.
+Give your AI builder a brief. PrettySites Web Builder helps it pick a design that fits, adapt the layout and motion to your brand, and check the result on desktop and mobile. Bring your own reference or let the skill find a starting point in PrettySites.
 
 [Download the skill ZIP](https://github.com/prettysites/web-builder/releases/latest/download/prettysites-web-builder.zip) · [Install](#install) · [Try a brief](#try-a-brief) · [Explore PrettySites](https://prettysites.io/?utm_source=github&utm_medium=agent-skill&utm_campaign=web-builder&utm_content=readme-cta)
 
@@ -41,6 +41,10 @@ Run these commands inside Claude Code:
 
 If you clone the repository, the skill folder is `plugins/prettysites-web-builder/skills/prettysites-web-builder`. Copy that whole folder, including references and scripts. Open a new chat or restart the agent if the skill does not appear.
 
+### Connect PrettySites MCP
+
+With the optional connector, your agent can search the PrettySites catalog and bring the selected design's build prompt into the chat when your account has access. The skill can also use the public previews in its [example list](plugins/prettysites-web-builder/skills/prettysites-web-builder/references/free-designs.md). [Connect PrettySites to your AI](https://prettysites.io/use-in-ai?utm_source=github&utm_medium=agent-skill&utm_campaign=web-builder&utm_content=readme-connect-mcp).
+
 ## Try a brief
 
 After installing, paste this into your agent:
@@ -53,6 +57,7 @@ Warm ivory, deep brown and one terracotta accent. Large, readable type.
 One memorable motion idea; keep the controls and supporting copy quiet.
 Use my project's existing stack, or a standalone index.html for a new project.
 
+Find a PrettySites reference that fits the brief and tell me what you'll adapt.
 Write the design spec, build the page, then inspect desktop and mobile
 screenshots with the available approved tools. Fix visible issues and
 explain anything you could not verify. Do not invent testimonials or metrics.
